@@ -3,81 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Photographies de tribunes, tifos et présentation de groupes ultras du football français.">
+  <meta name="description" content="Photos de tribunes et tifos ultras, avec des descriptions des groupes et de leurs cultures.">
+  <meta name="theme-color" content="#101114">
   <title>La Culture Ultras — Tribunes & tifos</title>
   <style>
-    :root { color-scheme: dark; --ink: #f5f1e8; --muted: #bbb7ad; --accent: #ff6b35; --panel: #191b1d; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #101112; color: var(--ink); font: 16px/1.6 system-ui, sans-serif; }
-    header { padding: 4.5rem max(1.25rem, calc((100% - 1120px)/2)); background: linear-gradient(120deg, #17191b, #342016); border-bottom: 3px solid var(--accent); }
-    header p { max-width: 700px; color: var(--muted); }
-    h1 { margin: 0; font-size: clamp(2.4rem, 7vw, 5rem); line-height: 1; letter-spacing: -.05em; }
-    h2 { margin-top: 0; }
-    main { max-width: 1120px; margin: auto; padding: 2rem 1.25rem 4rem; }
-    .intro { max-width: 780px; color: var(--muted); margin: 0 0 2rem; }
-    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 1.25rem; }
-    article { overflow: hidden; background: var(--panel); border: 1px solid #303235; border-radius: 12px; }
-    article img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #292b2d; }
-    .copy { padding: 1.1rem 1.2rem 1.3rem; }
-    .copy h3 { margin: 0 0 .45rem; color: var(--accent); }
-    .copy p { margin: .4rem 0; }
-    .credit { color: var(--muted); font-size: .82rem; }
-    footer { border-top: 1px solid #303235; padding: 1.5rem max(1.25rem, calc((100% - 1120px)/2)); color: var(--muted); }
-    a { color: #ffad8b; }
+    :root{color-scheme:dark;--ink:#f7f4ed;--muted:#c5c2bb;--accent:#f4c542;--panel:#17191deF;--line:#ffffff27}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101114;color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:#ffe28a}header{min-height:75vh;position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:end;padding:clamp(2rem,8vw,7rem) max(1.25rem,calc((100% - 1160px)/2));background:#182027;}
+    .hero-image,.hero-shade{position:absolute;inset:0;width:100%;height:100%;z-index:-2}.hero-image{object-fit:cover;opacity:.72;transition:opacity .5s}.hero-image.hidden{opacity:0}.hero-shade{z-index:-1;background:linear-gradient(90deg,#090a0bd9,#10111455 75%),linear-gradient(0deg,#101114 0%,transparent 60%)}
+    .hero-copy{max-width:780px}.eyebrow{color:var(--accent);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem}h1{font-size:clamp(3rem,9vw,7rem);line-height:.91;letter-spacing:-.065em;margin:.4rem 0 1rem}header p{max-width:650px;color:#f0ede6;font-size:clamp(1rem,2vw,1.2rem)}.hero-note{font-size:.82rem;color:#ddd}
+    .lights{position:absolute;top:8%;left:-10%;width:120%;height:3px;background:linear-gradient(90deg,transparent,#fff8c6,transparent);filter:drop-shadow(0 0 18px #fff5b0);animation:sweep 7s ease-in-out infinite alternate;z-index:-1;opacity:.85}
+    .flag{position:absolute;top:8%;right:7%;width:clamp(90px,18vw,220px);height:clamp(60px,12vw,145px);background:linear-gradient(90deg,#087d4d 0 33%,#f4f0dc 33% 66%,#d63232 66%);opacity:.2;transform-origin:left center;filter:blur(.2px);animation:wave 2.4s ease-in-out infinite alternate;z-index:-1}
+    @keyframes sweep{from{transform:translateX(-22%);opacity:.3}to{transform:translateX(22%);opacity:.9}}@keyframes wave{from{transform:perspective(500px) rotateY(-22deg) skewY(-2deg)}to{transform:perspective(500px) rotateY(18deg) skewY(2deg)}}
+    nav{position:sticky;top:0;z-index:5;display:flex;gap:1.25rem;justify-content:center;flex-wrap:wrap;padding:.7rem 1rem;background:#111216ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav a{text-decoration:none;font-weight:700;font-size:.9rem}
+    main{max-width:1160px;margin:auto;padding:3rem 1.25rem 5rem}.section-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.2rem}.section-head h2{margin:0;font-size:clamp(1.7rem,4vw,2.6rem)}.lead{max-width:760px;color:var(--muted);margin:.4rem 0 1.6rem}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.25rem}.card{overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 35px #0005;transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-5px);border-color:#f4c542aa}.photo-wrap{height:250px;position:relative;background:linear-gradient(135deg,#242a32,#37311f);overflow:hidden}.photo-wrap img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}.card:hover .photo-wrap img{transform:scale(1.045)}.photo-wrap .placeholder{display:grid;place-items:center;height:100%;color:#e8dcae;text-align:center;padding:1.5rem;font-weight:700;background:radial-gradient(ellipse at 50% 110%,#c64326 0 10%,#19252b 55%,#111216)}
+    .copy{padding:1.1rem 1.2rem 1.3rem}.copy h3{margin:0 0 .45rem;color:var(--accent);font-size:1.2rem}.copy p{margin:.45rem 0}.credit{font-size:.78rem;color:var(--muted);overflow-wrap:anywhere}.status{color:var(--muted);font-size:.86rem}.loader{display:inline-block;width:1em;height:1em;border:2px solid #fff5;border-top-color:var(--accent);border-radius:50%;animation:spin .7s linear infinite;vertical-align:-.15em;margin-right:.45em}@keyframes spin{to{transform:rotate(360deg)}}
+    .final-note{margin-top:2rem;color:var(--muted);font-size:.9rem}footer{padding:2rem 1.25rem;text-align:center;border-top:1px solid var(--line);color:var(--muted)}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
-  <header>
-    <h1>La Culture Ultras</h1>
-    <p>Dans les tribunes, les couleurs, les chants et les tifos racontent une histoire collective. Découvrez quelques scènes de supporters et les groupes qui font vivre ces virages.</p>
+  <header id="accueil">
+    <img class="hero-image hidden" id="heroImage" alt="" aria-hidden="true">
+    <div class="hero-shade"></div><div class="lights" aria-hidden="true"></div><div class="flag" aria-hidden="true"></div>
+    <div class="hero-copy"><span class="eyebrow">Passion • tribunes • tifos</span><h1>La Culture<br>Ultras</h1><p>Des virages qui vibrent, des chants qui rassemblent et des tifos préparés pendant des semaines : plongez dans les cultures de tribune et découvrez les groupes qui les font vivre.</p><p class="hero-note" id="heroCredit">La photo de fond se charge depuis Wikimedia Commons.</p></div>
   </header>
+  <nav aria-label="Navigation principale"><a href="#galerie">La galerie</a><a href="#brigade-loire">Brigade Loire</a><a href="#a-propos">À propos des photos</a></nav>
   <main>
-    <h2>Tribunes & groupes</h2>
-    <p class="intro">Une sélection de photographies de tribunes et d’animations. Les groupes ultras ont leurs propres histoires, traditions et identités : les descriptions ci-dessous présentent le contexte de chaque image sans prétendre résumer toute une communauté.</p>
-    <section class="gallery" aria-label="Photographies de tribunes ultras">
-      <article>
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/PSG-OM%202012%20%28Virage%20Auteuil%29.jpg" alt="Animation de supporters dans le Virage Auteuil lors d’un PSG-OM en 2012" loading="lazy">
-        <div class="copy">
-          <h3>Paris Saint-Germain — Virage Auteuil</h3>
-          <p>Le Virage Auteuil est l’une des tribunes emblématiques des supporters parisiens. Ses groupes ont contribué à façonner les chants, les couleurs et les grandes animations du Parc des Princes.</p>
-          <p class="credit">Photo : Romain B. — Wikimedia Commons, CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:PSG-OM_2012_(Virage_Auteuil).jpg">Voir la source</a>.</p>
-        </div>
-      </article>
-      <article>
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Caen-psg%20avril%202008.jpg" alt="Tribune lors de la rencontre Caen-PSG en avril 2008" loading="lazy">
-        <div class="copy">
-          <h3>Paris Saint-Germain — supporters en déplacement</h3>
-          <p>Les déplacements font partie de la culture des tribunes : les supporters suivent leur équipe loin de leur stade et y apportent chants, drapeaux et couleurs. Cette image est associée à la rencontre Caen-PSG d’avril 2008.</p>
-          <p class="credit">Photo : Philippe Agnifili — Wikimedia Commons, CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:Caen-psg_avril_2008.jpg">Voir la source</a>.</p>
-        </div>
-      </article>
-      <article>
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Virage%20nord%20OL%20-%20OL-OM%2016.12.07.jpg" alt="Animation dans le virage nord lors d’OL-OM en décembre 2007" loading="lazy">
-        <div class="copy">
-          <h3>Olympique lyonnais — Virage nord</h3>
-          <p>Le virage nord du stade de Gerland a longtemps été un lieu central du supportérisme lyonnais. Les tifos et animations de tribune expriment l’attachement au club et à la ville.</p>
-          <p class="credit">Photo : Lorenzo Gaudenzi — Wikimedia Commons, CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:Virage_nord_OL_-_OL-OM_16.12.07.jpg">Voir la source</a>.</p>
-        </div>
-      </article>
-      <article>
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Amiti%C3%A9NancySaarebruck.jpg" alt="Tifo de supporters de Nancy" loading="lazy">
-        <div class="copy">
-          <h3>AS Nancy-Lorraine — identité et amitié</h3>
-          <p>Les tifos peuvent célébrer l’histoire d’un club, une ville ou les liens entre supporters. Cette photographie montre une animation associée à Nancy et illustre la créativité collective des tribunes.</p>
-          <p class="credit">Photo : AIK1978 — Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Amiti%C3%A9NancySaarebruck.jpg">Voir la source</a>.</p>
-        </div>
-      </article>
-      <article>
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tifo%20PSG-OM%202012-11-25%2013-30-10%20823.jpg" alt="Tifo pendant le match PSG-OM du 25 novembre 2012" loading="lazy">
-        <div class="copy">
-          <h3>PSG-OM — le tifo comme spectacle collectif</h3>
-          <p>Lors des grandes affiches, une tribune peut devenir une immense toile. Un tifo demande préparation et coordination : chaque élément participe à une image pensée pour être vue depuis tout le stade.</p>
-          <p class="credit">Photo : Pymouss — Wikimedia Commons, CC BY-SA 3.0. <a href="https://commons.wikimedia.org/wiki/File:Tifo_PSG-OM_2012-11-25_13-30-10_823.jpg">Voir la source</a>.</p>
-        </div>
-      </article>
+    <section id="galerie">
+      <div class="section-head"><h2>Les tribunes en images</h2><span class="status" id="galleryStatus"><span class="loader"></span>Recherche de photos libres sur Wikimedia Commons…</span></div>
+      <p class="lead">Une galerie enrichie automatiquement avec des photos disponibles sur Wikimedia Commons. Chaque image renvoie à sa fiche source pour vérifier l’auteur et la licence.</p>
+      <div class="gallery" id="gallery" aria-live="polite"></div>
     </section>
-    <p class="intro" style="margin-top:2rem">Les images sont hébergées par Wikimedia Commons. Consultez chaque page source pour les conditions de réutilisation et les détails de licence. Cette galerie peut être enrichie avec d’autres clubs et groupes.</p>
+    <p class="final-note" id="a-propos">Les images proviennent de Wikimedia Commons et sont chargées depuis les pages de fichiers disponibles : cela évite les anciens liens directs cassés. Les crédits et licences sont affichés lorsqu’ils sont fournis par la fiche de chaque image. Les animations décoratives sont désactivées si votre appareil demande une réduction des mouvements.</p>
   </main>
-  <footer>La Culture Ultras — photographies, tifos, chants et culture des tribunes.</footer>
+  <footer>La Culture Ultras — histoires, photographies et animations des tribunes.</footer>
+  <script>
+    const topics = [
+      {id:'brigade-loire', title:'FC Nantes — Brigade Loire', query:'"Brigade Loire"', text:'La Brigade Loire anime le kop nantais à la Beaujoire. Tifos, chants et drapeaux participent à une identité de tribune liée au FC Nantes et à la ville. La photo de fond est choisie parmi les fichiers Commons correspondant à ce groupe.'},
+      {title:'Marseille — le virage et ses chants', query:'Marseille supporters tifo football', text:'À Marseille, la ferveur des virages se construit autour des chants, des couleurs et des animations collectives. Chaque tifo demande une préparation et une coordination importantes.'},
+      {title:'Paris — Virage Auteuil', query:'Paris Saint-Germain Auteuil tifo supporters', text:'Le Virage Auteuil est un haut lieu du supportérisme parisien. Les tifos et les chants donnent à la tribune une forte identité les soirs de match.'},
+      {title:'Lyon — les tribunes lyonnaises', query:'Olympique Lyonnais supporters tifo tribune', text:'À Lyon, les groupes de supporters mettent en scène leur attachement au club avec des chants, des drapeaux et des chorégraphies de tribune.'},
+      {title:'Saint-Étienne — le Chaudron', query:'Saint-Etienne supporters tifo football', text:'Le stade Geoffroy-Guichard, surnommé le Chaudron, est connu pour ses tribunes et ses chants. Les animations célèbrent l’histoire des Verts et leur public.'},
+      {title:'Lens — chants et couleurs', query:'Lens supporters tifo football', text:'À Lens, les supporters font vivre les couleurs sang et or dans les tribunes. Les chants et les animations collectives sont au cœur des jours de match.'},
+      {title:'Strasbourg — la Meinau en fête', query:'Strasbourg supporters tifo football', text:'À la Meinau, les animations de tribune mettent en avant l’attachement au Racing et à son territoire, dans une ambiance portée par les chants.'},
+      {title:'Bordeaux — passion des tribunes', query:'Bordeaux supporters tifo football', text:'Les supporters bordelais font vivre les couleurs de leur club par les chants, les drapeaux et les tifos, qui transforment la tribune en décor collectif.'}
+    ];
+    const api='https://commons.wikimedia.org/w/api.php';
+    function metadata(page,key){return page.imageinfo?.[0]?.extmetadata?.[key]?.value||''}
+    function clean(value){const el=document.createElement('span');el.innerHTML=value;return el.textContent||el.innerText||''}
+    async function findImages(query,limit=5){
+      const params=new URLSearchParams({action:'query',generator:'search',gsrsearch:query,gsrnamespace:'6',gsrlimit:String(limit),prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'1200',format:'json',origin:'*'});
+      const response=await fetch(`${api}?${params}`);if(!response.ok)throw new Error('Wikimedia Commons indisponible');
+      const data=await response.json();return Object.values(data.query?.pages||{}).filter(p=>p.imageinfo?.[0]?.thumburl||p.imageinfo?.[0]?.url);
+    }
+    function addCard(topic,page){
+      const info=page.imageinfo[0],image=info.thumburl||info.url,title=page.title.replace(/^File:/,'');
+      const card=document.createElement('article');card.className='card';if(topic.id)card.id=topic.id;
+      const wrap=document.createElement('div');wrap.className='photo-wrap';const img=document.createElement('img');img.src=image;img.alt=`${topic.title} — ${title}`;img.loading='lazy';img.decoding='async';img.onerror=()=>{img.remove();const fallback=document.createElement('div');fallback.className='placeholder';fallback.textContent='Photo temporairement indisponible — ouvrir la source Commons';wrap.append(fallback)};wrap.append(img);
+      const copy=document.createElement('div');copy.className='copy';const h=document.createElement('h3');h.textContent=topic.title;const p=document.createElement('p');p.textContent=topic.text;const credit=document.createElement('p');credit.className='credit';
+      const artist=clean(metadata(page,'Artist')||metadata(page,'Credit')||'Auteur indiqué sur Wikimedia Commons');const license=clean(metadata(page,'LicenseShortName')||'Licence à vérifier sur la fiche source');const link=document.createElement('a');link.href=`https://commons.wikimedia.org/wiki/${encodeURIComponent(page.title.replaceAll(' ','_'))}`;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Source et licence';credit.append(document.createTextNode(`Photo : ${artist}. ${license}. `),link);copy.append(h,p,credit);card.append(wrap,copy);return card;
+    }
+    async function loadGallery(){
+      const gallery=document.getElementById('gallery'),status=document.getElementById('galleryStatus');let count=0;
+      await Promise.all(topics.map(async(topic)=>{try{const pages=await findImages(topic.query,topic.id?4:3);pages.forEach(page=>{gallery.append(addCard(topic,page));count++});if(topic.id&&pages[0]){const hero=document.getElementById('heroImage');hero.src=pages[0].imageinfo[0].thumburl||pages[0].imageinfo[0].url;hero.onload=()=>hero.classList.remove('hidden');document.getElementById('heroCredit').textContent=`Fond : ${pages[0].title.replace(/^File:/,'')} — Wikimedia Commons. Ouvrez la première photo Brigade Loire pour voir sa fiche et sa licence.`}}catch(error){console.warn('Recherche Commons échouée pour',topic.title,error)}}));
+      status.textContent=count?`${count} photo${count>1?'s':''} trouvée${count>1?'s':''} — les images arrivent de Wikimedia Commons.`:'Impossible de récupérer les photos pour le moment. Réessayez plus tard ou consultez les catégories Wikimedia Commons.';
+    }
+    loadGallery();
+  </script>
 </body>
 </html>
